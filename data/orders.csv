@@ -1,0 +1,13 @@
+order_id,order_date,partner,partner_type,sku,category,quantity,unit_price,total_amount
+1,2025-12-01,Apple Store 三里屯,Direct Retail,iPhone 15 Pro 256G,iPhone,10,8999.00,89990.00
+2,2025-12-15,Apple Store 三里屯,Direct Retail,iPhone 15 128G,iPhone,9,5999.00,53991.00
+3,2025-12-03,京东自营 Apple 旗舰店,E-commerce,iPhone 15 Pro 256G,iPhone,20,8999.00,179980.00
+4,2025-12-08,京东自营 Apple 旗舰店,E-commerce,iPad Pro 11 M4,iPad,5,8998.00,44990.00
+5,2025-12-22,京东自营 Apple 旗舰店,E-commerce,AirPods Pro 2,Accessory,10,1899.00,18990.00
+6,2025-12-05,天猫 Apple 官方旗舰店,E-commerce,iPad Air 11 M2,iPad,25,4799.20,119980.00
+7,2025-12-12,天猫 Apple 官方旗舰店,E-commerce,MacBook Air M3 13,Mac,10,9499.00,94990.00
+8,2025-12-25,天猫 Apple 官方旗舰店,E-commerce,AirPods Pro 2,Accessory,20,1899.00,37980.00
+9,2025-12-10,苏宁易购 苹果授权专营,Authorized Reseller,iPhone 15 128G,iPhone,5,5999.00,29995.00
+10,2025-12-20,苏宁易购 苹果授权专营,Authorized Reseller,iPad Air 11 M2,iPad,5,4799.00,23995.00
+11,2025-12-06,教育行业代理商-华师大,Education,MacBook Air M3 13,Mac,6,9499.00,56994.00
+12,2025-12-18,教育行业代理商-华师大,Education,iPad Air 11 M2,iPad,5,4799.00,23995.00
